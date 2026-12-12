@@ -1,3 +1,5 @@
+> Imported copy of [autohandai/code-cli](https://github.com/autohandai/code-cli) by autohandai, kept for reference.
+
 # Autohand Code CLI
 
 [![Bun](https://img.shields.io/badge/Bun-%23c61f33?style=flat&logo=bun&logoColor=white)](https://bun.sh)
